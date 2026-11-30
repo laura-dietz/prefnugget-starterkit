@@ -38,3 +38,6 @@ htmlcov/
 
 # Agent instructions and settings stay local
 .claude/
+
+# Local issue tracker
+.beads/

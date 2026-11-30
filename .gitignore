@@ -21,3 +21,20 @@ CLAUDE.md
 
 # Fetched evaluation data (fetch_pilot_dataset.sh); never committed
 /local-data/
+
+# Build output, caches and local environments
+*.py[cod]
+dist/
+site/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+
+# Local environment files and LLM prompt caches
+.env.local*
+
+# Agent instructions and settings stay local
+.claude/
